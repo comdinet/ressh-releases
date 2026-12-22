@@ -3,6 +3,16 @@
   <channel>
     <title>ReSSH</title>
     <item>
+      <title>Version 0.3.13</title>
+      <pubDate>Tue, 22 Dec 2026 14:02:15 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A session no longer hangs after login when the Mac is busy.</li><li>Short elliptic-curve keys made by the openssl that comes with macOS now load.</li><li>Files left behind by a crash are cleaned up once, when ReSSH starts.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/ressh-releases/releases/download/v0.3.13/ReSSH-0.3.13.zip" type="application/octet-stream" sparkle:edSignature="4Hu1gK8nnLQpug7SesUfIBENRyxjY6v8Gbhp8x6uPJcUZZiBMO7IPIiWZxXdY4HTyRTt/Qm2fCzQJA2vN9RYDA==" length="11566162"/>
+    </item>
+    <item>
       <title>Version 0.3.12</title>
       <pubDate>Fri, 13 Nov 2026 16:38:16 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
