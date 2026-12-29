@@ -3,6 +3,16 @@
   <channel>
     <title>ReSSH</title>
     <item>
+      <title>Version 0.3.14</title>
+      <pubDate>Tue, 29 Dec 2026 09:51:52 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Claude’s requests now show which session is asking, its folder, what it wants to do and on which host.</li><li>Updating Claude no longer makes ReSSH ask you to allow it again.</li><li>Claude can ask to add a host or change one. You approve every request, and it can never touch passwords, keys or AI access, or remove PRODUCTION.</li><li>Long requests scroll, with the warnings and buttons always in view.</li></ul>]]></description>
+      <enclosure url="https://github.com/comdinet/ressh-releases/releases/download/v0.3.14/ReSSH-0.3.14.zip" type="application/octet-stream" sparkle:edSignature="VUtLwtwIUX0d1BbGIsYqi1yZGa+cX51g+BJDLjESG45ydTS3MifRhBRkFUrQBlYqsEi4D8Bz8VpbtIIUMyZABA==" length="11763942"/>
+    </item>
+    <item>
       <title>Version 0.3.13</title>
       <pubDate>Tue, 22 Dec 2026 14:02:15 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
